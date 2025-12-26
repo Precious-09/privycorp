@@ -1,0 +1,92 @@
+:root {
+  --gold: #d4af37;
+  --bg: #0b0b0d; 
+  --glass: rgba(255,255,255,0.05);
+}
+
+body {
+  background: var(--bg);
+  font-family: "Inter", sans-serif;
+  color: white;
+}
+
+.glass-panel {
+  background: var(--glass);
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.07);
+  backdrop-filter: blur(12px);
+}
+
+.text-warning {
+  color: var(--gold) !important;
+}
+
+.btn-outline-warning {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.btn-outline-warning:hover {
+  background: rgba(212,175,55,0.15);
+  color: var(--gold);
+}
+
+.card-img-top {
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+
+body, html {
+  color: #ffffff;
+  background-color: #000 !important;
+}
+
+
+.text-muted {
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+
+
+.text-dark {
+  color: #ffffff !important;
+}
+
+
+.text-warning {
+  color: #FFD700 !important;
+}
+
+
+.card, .glass-panel, .modal-content {
+  color: #ffffff !important;
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(255, 215, 0, 0.2) !important;
+}
+
+
+.btn-warning,
+.btn-warning.text-dark {
+  color: #000 !important;
+}
+
+.glass-wrapper {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(14px);
+  border-radius: 16px;
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.glass-card {
+  background: rgba(20, 20, 30, 0.65);
+  backdrop-filter: blur(18px);
+  border-radius: 18px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
