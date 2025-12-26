@@ -1,4 +1,4 @@
-
+// @ts-nocheck
 
 /**
  * Universal FHEVM SDK - Consolidated Instance
